@@ -26,11 +26,11 @@ A modern social media platform built with Next.js, TypeScript, and PostgreSQL wh
 
 ## Screenshots
 
-![Social-Media-Platform Home](./frontend/public/home.PNG)
+![Social-Media-Platform Home](./public/home.PNG)
 
 ## Live Demo
 
-
+https://fullstack-social-media-platform-9m6.vercel.app/
 
 ## GitHub Repository
 
